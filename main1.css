@@ -1,0 +1,65 @@
+ 
+*{
+    box-sizing: border-box;
+}
+
+h1 {
+    color:crimson;
+}
+
+p, h3 {
+    color: rgb(78, 75, 75);
+}
+
+hr {
+    border: none;
+    height: 3px;
+    background-color: rgb(78, 75, 75);
+    width: 80%;
+    border-radius: 10px;
+
+}
+
+body {
+    background: linear-gradient(to bottom, 
+        black 10%,
+        #8b0000 160%,
+        #8b0000 100%);
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    text-align: center;
+}
+
+button {
+    background-color: darkred;
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 30px;
+    transition: 0.4s;
+    box-shadow: 5px 5px 20px black;
+}
+
+button:hover {
+    background-color: rgb(113, 1, 1);
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+
+.Log {
+    background-color: rgb(30, 7, 7);
+    margin-left: 20px;
+}
+
+.Reg {
+    background-color:darkred;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    color: #3b0101;
+}
+
+
